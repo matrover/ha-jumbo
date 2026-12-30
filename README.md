@@ -1,6 +1,6 @@
 # Jumbo for Home Assistant
 
-[![hacs_badge](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
+![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5)
 
 Unofficial Home Assistant custom integration for **Jumbo** (Dutch supermarket).
 Brings your Jumbo shopping list ("lijstje") into Home Assistant as a `todo`
@@ -26,12 +26,17 @@ automations or voice commands.
 
 Polling interval: 5 minutes.
 
-## Installation (HACS)
+## Installation (Home Assistant Marketplace)
 
-1. HACS → **Integrations** → ⋯ → **Custom repositories**
-2. Add `https://github.com/matrover/ha-jumbo` with category **Integration**
-3. Install **Jumbo**, then restart Home Assistant
-4. **Settings → Devices & services → Add integration → Jumbo**
+Home Assistant 2026.11+ has the Marketplace built in (it replaced HACS).
+
+1. **Settings → Marketplace → Add from link** and enter
+   `https://github.com/matrover/ha-jumbo` (until the repository is part of the
+   default Marketplace catalog).
+2. Install **Jumbo**.
+3. **Settings → Devices & services → Add integration → Jumbo**
+
+Older Home Assistant versions: add the same URL as a custom repository in HACS.
 
 Manual install: copy `custom_components/jumbo` into `<config>/custom_components/`
 and restart.
