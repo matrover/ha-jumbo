@@ -1,0 +1,101 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jumbo-account koppelen",
+        "description": "Plak de jumbo.com-sessiecookies: de JSON uit jumbo-helper (`~/.jumbo/cookies.json`) of een `Cookie:`-header-regel uit de browser.",
+        "data": {
+          "name": "Naam",
+          "cookies": "Jumbo-sessiecookies"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Jumbo-sessiecookies vernieuwen",
+        "description": "De Jumbo-sessie van {name} is verlopen. Log opnieuw in op jumbo.com en plak de nieuwe cookies.",
+        "data": {
+          "cookies": "Jumbo-sessiecookies"
+        }
+      }
+    },
+    "error": {
+      "invalid_format": "Cookies konden niet gelezen worden. Plak de JSON uit cookies.json of een Cookie-header-regel.",
+      "invalid_auth": "Deze cookies zijn niet ingelogd (anonieme sessie). Log in op jumbo.com en kopieer nieuwe cookies.",
+      "cannot_connect": "Jumbo is niet bereikbaar. Probeer het later opnieuw.",
+      "unknown": "Onverwachte fout bij het controleren van de cookies."
+    },
+    "abort": {
+      "reauth_successful": "De Jumbo-sessiecookies zijn bijgewerkt."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "basket_total": {
+        "name": "Mandje totaal"
+      },
+      "basket_items": {
+        "name": "Mandje producten"
+      },
+      "next_delivery": {
+        "name": "Volgende bezorging"
+      }
+    }
+  },
+  "services": {
+    "add_to_basket": {
+      "name": "Toevoegen aan mandje",
+      "description": "Voeg een product toe aan het Jumbo-mandje (op sku, of op term via bestelgeschiedenis/zoeken).",
+      "fields": {
+        "term": {
+          "name": "Term",
+          "description": "Productomschrijving."
+        },
+        "sku": {
+          "name": "SKU",
+          "description": "Jumbo-product-sku."
+        },
+        "quantity": {
+          "name": "Aantal",
+          "description": "Aantal stuks."
+        }
+      }
+    },
+    "add_to_list": {
+      "name": "Toevoegen aan lijstje",
+      "description": "Voeg een los tekstregel-item toe aan het Jumbo-lijstje.",
+      "fields": {
+        "term": {
+          "name": "Term",
+          "description": "Tekst van het item."
+        }
+      }
+    },
+    "search": {
+      "name": "Producten zoeken",
+      "description": "Zoek Jumbo-producten.",
+      "fields": {
+        "term": {
+          "name": "Term",
+          "description": "Zoekterm."
+        },
+        "limit": {
+          "name": "Limiet",
+          "description": "Maximaal aantal resultaten."
+        }
+      }
+    },
+    "habit": {
+      "name": "Gewoonte-lookup",
+      "description": "Wat koop ik normaal voor deze term?",
+      "fields": {
+        "term": {
+          "name": "Term",
+          "description": "Productomschrijving."
+        },
+        "limit": {
+          "name": "Limiet",
+          "description": "Maximaal aantal matches."
+        }
+      }
+    }
+  }
+}

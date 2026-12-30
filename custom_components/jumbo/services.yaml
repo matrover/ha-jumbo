@@ -1,0 +1,60 @@
+add_to_basket:
+  name: Add to basket
+  description: Add a product to the Jumbo basket. Give a sku, or a term (resolved from your order history first, then product search).
+  fields:
+    term:
+      name: Term
+      description: Product description, e.g. "halfvolle melk".
+      example: halfvolle melk
+    sku:
+      name: SKU
+      description: Jumbo product sku (takes precedence over term).
+      example: "771364CAN"
+    quantity:
+      name: Quantity
+      description: Number of items (default 1).
+      default: 1
+      selector:
+        number:
+          min: 1
+          max: 99
+add_to_list:
+  name: Add to list
+  description: Add a free-text item to the Jumbo shopping list (lijstje).
+  fields:
+    term:
+      name: Term
+      description: Text of the item.
+      example: cottage cheese
+search:
+  name: Search products
+  description: Search Jumbo products and return the matches (no account changes).
+  fields:
+    term:
+      name: Term
+      description: Search term.
+      example: cottage cheese
+    limit:
+      name: Limit
+      description: Maximum number of results (default 5).
+      default: 5
+      selector:
+        number:
+          min: 1
+          max: 25
+habit:
+  name: Habit lookup
+  description: What do I usually buy for this term? Ranked by frequency in your recent orders.
+  fields:
+    term:
+      name: Term
+      description: Product description.
+      example: melk
+    limit:
+      name: Limit
+      description: Maximum number of matches (default 5).
+      default: 5
+      selector:
+        number:
+          min: 1
+          max: 25

@@ -1,0 +1,71 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect your Jumbo account",
+        "description": "Paste the contents of your jumbo.com session cookies: the JSON from jumbo-helper (`~/.jumbo/cookies.json`) or a `Cookie:` header line copied from the browser.",
+        "data": {
+          "name": "Name",
+          "cookies": "Jumbo session cookies"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Refresh Jumbo session cookies",
+        "description": "The Jumbo session for {name} has expired. Log in at jumbo.com again and paste the new cookies.",
+        "data": {
+          "cookies": "Jumbo session cookies"
+        }
+      }
+    },
+    "error": {
+      "invalid_format": "Could not read the cookies. Paste the JSON from cookies.json or a Cookie header line.",
+      "invalid_auth": "These cookies are not logged in (anonymous session). Log in at jumbo.com and copy fresh cookies.",
+      "cannot_connect": "Could not reach Jumbo. Try again later.",
+      "unknown": "Unexpected error while validating the cookies."
+    },
+    "abort": {
+      "reauth_successful": "The Jumbo session cookies were updated."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "basket_total": {"name": "Basket total"},
+      "basket_items": {"name": "Basket items"},
+      "next_delivery": {"name": "Next delivery"}
+    }
+  },
+  "services": {
+    "add_to_basket": {
+      "name": "Add to basket",
+      "description": "Add a product to the Jumbo basket (by sku, or by term via order history / search).",
+      "fields": {
+        "term": {"name": "Term", "description": "Product description."},
+        "sku": {"name": "SKU", "description": "Jumbo product sku."},
+        "quantity": {"name": "Quantity", "description": "Number of items."}
+      }
+    },
+    "add_to_list": {
+      "name": "Add to list",
+      "description": "Add a free-text item to the Jumbo shopping list.",
+      "fields": {
+        "term": {"name": "Term", "description": "Text of the item."}
+      }
+    },
+    "search": {
+      "name": "Search products",
+      "description": "Search Jumbo products.",
+      "fields": {
+        "term": {"name": "Term", "description": "Search term."},
+        "limit": {"name": "Limit", "description": "Maximum results."}
+      }
+    },
+    "habit": {
+      "name": "Habit lookup",
+      "description": "What do I usually buy for this term?",
+      "fields": {
+        "term": {"name": "Term", "description": "Product description."},
+        "limit": {"name": "Limit", "description": "Maximum matches."}
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "domain": "jumbo",
+  "name": "Jumbo",
+  "codeowners": ["@matrover"],
+  "config_flow": true,
+  "documentation": "https://github.com/matrover/ha-jumbo",
+  "issue_tracker": "https://github.com/matrover/ha-jumbo/issues",
+  "iot_class": "cloud_polling",
+  "integration_type": "service",
+  "requirements": [],
+  "version": "0.1.0"
+}
