@@ -13,7 +13,7 @@
         "title": "Refresh Jumbo session cookies",
         "description": "The Jumbo session for {name} has expired. Log in at jumbo.com again and paste the new cookies.",
         "data": {
-          "cookies": "Jumbo session cookies"
+          "cookies": "[%key:component::jumbo::config::step::user::data::cookies%]"
         }
       }
     },

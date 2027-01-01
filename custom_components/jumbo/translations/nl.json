@@ -13,7 +13,7 @@
         "title": "Jumbo-sessiecookies vernieuwen",
         "description": "De Jumbo-sessie van {name} is verlopen. Log opnieuw in op jumbo.com en plak de nieuwe cookies.",
         "data": {
-          "cookies": "Jumbo-sessiecookies"
+          "cookies": "[%key:component::jumbo::config::step::user::data::cookies%]"
         }
       }
     },
